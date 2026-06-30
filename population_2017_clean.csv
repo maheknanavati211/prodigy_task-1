@@ -1,0 +1,213 @@
+country,country_code,population
+China,CHN,1383981000.0
+India,IND,1339180000.0
+United States,USA,325524000.0
+Indonesia,IDN,263991000.0
+Brazil,BRA,209288000.0
+Pakistan,PAK,197016000.0
+Nigeria,NGA,190886000.0
+Bangladesh,BGD,164670000.0
+Russian Federation,RUS,144231000.0
+Mexico,MEX,129163000.0
+Japan,JPN,126641000.0
+Ethiopia,ETH,104957000.0
+Philippines,PHL,104918000.0
+"Egypt, Arab Rep.",EGY,97553000.0
+Vietnam,VNM,93652000.0
+Germany,DEU,82581000.0
+"Congo, Dem. Rep.",COD,81340000.0
+"Iran, Islamic Rep.",IRN,81163000.0
+Turkey,TUR,80745000.0
+Thailand,THA,69038000.0
+France,FRA,67143000.0
+United Kingdom,GBR,66013000.0
+Italy,ITA,60570000.0
+Tanzania,TZA,57310000.0
+South Africa,ZAF,56639000.0
+Myanmar,MMR,53371000.0
+"Korea, Rep.",KOR,51439000.0
+Kenya,KEN,49700000.0
+Colombia,COL,49066000.0
+Spain,ESP,46460000.0
+Ukraine,UKR,44776000.0
+Argentina,ARG,44271000.0
+Uganda,UGA,42863000.0
+Algeria,DZA,41318000.0
+Sudan,SDN,40533000.0
+Iraq,IRQ,38275000.0
+Poland,POL,37908000.0
+Canada,CAN,36613000.0
+Morocco,MAR,35740000.0
+Afghanistan,AFG,35530000.0
+Saudi Arabia,SAU,32938000.0
+Uzbekistan,UZB,32262000.0
+Peru,PER,32165000.0
+"Venezuela, RB",VEN,31977000.0
+Malaysia,MYS,31624000.0
+Angola,AGO,29784000.0
+Mozambique,MOZ,29669000.0
+Nepal,NPL,29305000.0
+Ghana,GHA,28834000.0
+"Yemen, Rep.",YEM,28250000.0
+Madagascar,MDG,25571000.0
+"Korea, Dem. People’s Rep.",PRK,25491000.0
+Australia,AUS,24446000.0
+Cote d'Ivoire,CIV,24295000.0
+Cameroon,CMR,24054000.0
+Niger,NER,21477000.0
+Sri Lanka,LKA,21302000.0
+Romania,ROU,19586000.0
+Burkina Faso,BFA,19193000.0
+Malawi,MWI,18622000.0
+Mali,MLI,18542000.0
+Syrian Arab Republic,SYR,18270000.0
+Chile,CHL,18055000.0
+Kazakhstan,KAZ,17996000.0
+Zambia,ZMB,17094000.0
+Netherlands,NLD,17073000.0
+Guatemala,GTM,16914000.0
+Ecuador,ECU,16625000.0
+Zimbabwe,ZWE,16530000.0
+Cambodia,KHM,16005000.0
+Senegal,SEN,15851000.0
+Chad,TCD,14900000.0
+Somalia,SOM,14743000.0
+Guinea,GIN,12717000.0
+South Sudan,SSD,12576000.0
+Rwanda,RWA,12208000.0
+Tunisia,TUN,11532000.0
+Cuba,CUB,11485000.0
+Belgium,BEL,11416000.0
+Benin,BEN,11176000.0
+Bolivia,BOL,11052000.0
+Haiti,HTI,10981000.0
+Burundi,BDI,10864000.0
+Dominican Republic,DOM,10767000.0
+Greece,GRC,10726000.0
+Czech Republic,CZE,10571000.0
+Portugal,PRT,10286000.0
+Sweden,SWE,9971000.0
+Azerbaijan,AZE,9868000.0
+Hungary,HUN,9785000.0
+Jordan,JOR,9702000.0
+Belarus,BLR,9480000.0
+United Arab Emirates,ARE,9400000.0
+Honduras,HND,9265000.0
+Tajikistan,TJK,8921000.0
+Austria,AUT,8770000.0
+Israel,ISR,8682000.0
+Switzerland,CHE,8441000.0
+Papua New Guinea,PNG,8251000.0
+Togo,TGO,7798000.0
+Sierra Leone,SLE,7557000.0
+"Hong Kong SAR, China",HKG,7406000.0
+Bulgaria,BGR,7075000.0
+Serbia,SRB,7031000.0
+Lao PDR,LAO,6858000.0
+Paraguay,PRY,6811000.0
+El Salvador,SLV,6378000.0
+Libya,LBY,6375000.0
+Nicaragua,NIC,6218000.0
+Kyrgyz Republic,KGZ,6173000.0
+Lebanon,LBN,6082000.0
+Turkmenistan,TKM,5758000.0
+Denmark,DNK,5751000.0
+Singapore,SGP,5688000.0
+Finland,FIN,5510000.0
+Slovak Republic,SVK,5431000.0
+Norway,NOR,5289000.0
+"Congo, Rep.",COG,5261000.0
+Costa Rica,CRI,4906000.0
+Ireland,IRL,4815000.0
+New Zealand,NZL,4736000.0
+Liberia,LBR,4732000.0
+West Bank and Gaza,PSE,4674000.0
+Central African Republic,CAF,4659000.0
+Oman,OMN,4636000.0
+Mauritania,MRT,4420000.0
+Croatia,HRV,4155000.0
+Kuwait,KWT,4137000.0
+Panama,PAN,4099000.0
+Georgia,GEO,3715000.0
+Moldova,MDA,3544000.0
+Bosnia and Herzegovina,BIH,3507000.0
+Uruguay,URY,3457000.0
+Puerto Rico,PRI,3410000.0
+Mongolia,MNG,3076000.0
+Armenia,ARM,2930000.0
+Jamaica,JAM,2890000.0
+Albania,ALB,2879000.0
+Lithuania,LTU,2856000.0
+Qatar,QAT,2639000.0
+Namibia,NAM,2534000.0
+Botswana,BWA,2292000.0
+Lesotho,LSO,2233000.0
+"Gambia, The",GMB,2101000.0
+"Macedonia, FYR",MKD,2083000.0
+Slovenia,SVN,2066000.0
+Gabon,GAB,2025000.0
+Latvia,LVA,1950000.0
+Guinea-Bissau,GNB,1861000.0
+Kosovo,XKX,1814000.0
+Bahrain,BHR,1493000.0
+Trinidad and Tobago,TTO,1369000.0
+Swaziland,SWZ,1367000.0
+Estonia,EST,1313000.0
+Timor-Leste,TLS,1296000.0
+Equatorial Guinea,GNQ,1268000.0
+Mauritius,MUS,1267000.0
+Cyprus,CYP,1180000.0
+Djibouti,DJI,957000.0
+Fiji,FJI,906000.0
+Comoros,COM,814000.0
+Bhutan,BTN,808000.0
+Guyana,GUY,778000.0
+Montenegro,MNE,623000.0
+"Macao SAR, China",MAC,623000.0
+Solomon Islands,SLB,611000.0
+Luxembourg,LUX,590000.0
+Suriname,SUR,563000.0
+Cabo Verde,CPV,546000.0
+Malta,MLT,439000.0
+Brunei Darussalam,BRN,429000.0
+Maldives,MDV,423000.0
+"Bahamas, The",BHS,395000.0
+Belize,BLZ,375000.0
+Iceland,ISL,337000.0
+Barbados,BRB,286000.0
+French Polynesia,PYF,283000.0
+New Caledonia,NCL,281000.0
+Vanuatu,VUT,276000.0
+Sao Tome and Principe,STP,204000.0
+Samoa,WSM,196000.0
+St. Lucia,LCA,179000.0
+Channel Islands,CHI,165000.0
+Guam,GUM,164000.0
+Curacao,CUW,161000.0
+Kiribati,KIR,116000.0
+St. Vincent and the Grenadines,VCT,110000.0
+Tonga,TON,108000.0
+Grenada,GRD,108000.0
+"Micronesia, Fed. Sts.",FSM,106000.0
+Aruba,ABW,105000.0
+Virgin Islands (U.S.),VIR,103000.0
+Antigua and Barbuda,ATG,102000.0
+Seychelles,SYC,95000.0
+Isle of Man,IMN,84000.0
+Andorra,AND,77000.0
+Dominica,DMA,74000.0
+Cayman Islands,CYM,62000.0
+American Samoa,ASM,56000.0
+Northern Mariana Islands,MNP,55000.0
+St. Kitts and Nevis,KNA,55000.0
+Marshall Islands,MHL,53000.0
+Faroe Islands,FRO,49000.0
+Monaco,MCO,39000.0
+Liechtenstein,LIE,38000.0
+Gibraltar,GIB,35000.0
+Turks and Caicos Islands,TCA,35000.0
+San Marino,SMR,33000.0
+British Virgin Islands,VGB,31000.0
+Palau,PLW,22000.0
+Nauru,NRU,13000.0
+Tuvalu,TUV,11000.0
